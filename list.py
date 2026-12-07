@@ -30,3 +30,24 @@
 # a.reverse()
 # print(a)
 # print(len(a))
+
+# numbers=[9,7,-1,-2,0]
+# positive=[n for n in numbers if n>0]
+# print(positive)
+
+# num1=[2,3,4]
+# num2=[8,9,10]
+# result=[n for n in num1+num2]
+# print(result)
+
+# num=[2,-2,9,-1]
+# result=[n if n>0 else 0 for n in num]
+# print(result)
+
+a=[[1,2,3],[6,7]]
+list=[n for b in a for n in b]
+print(list)
+
+
+
+
