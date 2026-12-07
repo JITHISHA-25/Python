@@ -24,9 +24,9 @@
 # print(a.index(1))
 # a=[1,1,2,3,4,5]
 # print(a.count(1))
-a=[4,3,7,5,2]
-a.sort()
-print(a)
-a.reverse()
-print(a)
-print(len(a))
+# a=[4,3,7,5,2]
+# a.sort()
+# print(a)
+# a.reverse()
+# print(a)
+# print(len(a))

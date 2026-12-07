@@ -10,7 +10,7 @@
 # print(type(a))
 # a=True
 # print(type(a))
-a="hello"
-print(type(a))
-print(a[0])
-print(a[-1])
+# a="hello"
+# print(type(a))
+# print(a[0])
+# print(a[-1])
