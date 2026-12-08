@@ -68,6 +68,6 @@
 # result = list(filter(lambda n: n > 1 and all(n % i != 0 for i in range(2, n)), numbers))
 # print(result)
 
-prices = [100, 250, 500, 750, 1000]
-result = list(map(lambda x: "₹" + str(x), prices))
-print(result)
+# prices = [100, 250, 500, 750, 1000]
+# result = list(map(lambda x: "₹" + str(x), prices))
+# print(result)

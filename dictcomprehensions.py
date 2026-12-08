@@ -53,7 +53,7 @@
 
 # sentence = "python is easy and python is powerful"
 # words = sentence.split()
-# result = {word: words.count(word) for word in set(words)}
+# result = {word: words.count(word) for word in words}
 # print(result)
 
 # data = {"a": 10, "b": 20, "c": 10, "d": 30}
@@ -75,11 +75,15 @@
 # result = {keys[i]: values[i] for i in range(len(keys))} if len(keys) == len(values) else {}
 # print(result)
 
-students = {
-    "Anu": 85,
-    "Riya": 35,
-    "Binu": 60,
-    "Meera": 25
-}
-result = {name: "Pass" if marks >= 40 else "Fail" for name, marks in students.items()}
+# students = {
+#     "Anu": 85,
+#     "Riya": 35,
+#     "Binu": 60,
+#     "Meera": 25
+# }
+# result = {name: "Pass" if marks >= 40 else "Fail" for name, marks in students.items()}
+# print(result)
+
+n={"a":12,"b":"blue","c":45.5,"d":"green"}
+result={k:v for k,v in n.items() if isinstance(v,str)}
 print(result)
