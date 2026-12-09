@@ -46,14 +46,6 @@
 # result = [(x, y) for x in list1 for y in list2]
 # print(result)
 
-# matrix = [
-#     [1, 2, 3],
-#     [4, 5, 6],
-#     [7, 8, 9]
-# ]
-# result = [matrix[i][i] for i in range(len(matrix))]
-# print(result)
-
 # digits = [1, 2, 3, 4, 5]
 # result = [x * 10 + y for x in digits for y in digits if x != y]
 # print(result)

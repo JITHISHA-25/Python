@@ -60,19 +60,11 @@
 # result = {v: k for k, v in data.items() if list(data.values()).count(v) == 1}
 # print(result)
 
-# result = {x: x > 1 and all(x % i != 0 for i in range(2, x)) for x in range(1, 21)}
-# print(result)
-
 # numbers = [1, 2, 2, 3, 3, 3, 4]
-# result = {x: numbers.count(x) for x in set(numbers)}
+# result = {x: numbers.count(x) for x in numbers}
 # print(result)
 
 # result = {x: "Even" if x % 2 == 0 else "Odd" for x in range(1, 31)}
-# print(result)
-
-# keys = ["a", "b", "c"]
-# values = [10, 20, 30]
-# result = {keys[i]: values[i] for i in range(len(keys))} if len(keys) == len(values) else {}
 # print(result)
 
 # students = {
@@ -84,6 +76,7 @@
 # result = {name: "Pass" if marks >= 40 else "Fail" for name, marks in students.items()}
 # print(result)
 
-n={"a":12,"b":"blue","c":45.5,"d":"green"}
-result={k:v for k,v in n.items() if isinstance(v,str)}
-print(result)
+# n={"a":12,"b":"blue","c":45.5,"d":"green"}
+# result={k:v for k,v in n.items() if isinstance(v,str)}
+# print(result)
+
