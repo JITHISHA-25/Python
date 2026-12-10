@@ -44,9 +44,9 @@
 # result=[n if n>0 else 0 for n in num]
 # print(result)
 
-a=[[1,2,3],[6,7]]
-list=[n for b in a for n in b]
-print(list)
+# a=[[1,2,3],[6,7]]
+# list=[n for b in a for n in b]
+# print(list)
 
 
 
