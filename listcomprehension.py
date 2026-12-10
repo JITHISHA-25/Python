@@ -50,6 +50,16 @@
 # result = [x * 10 + y for x in digits for y in digits if x != y]
 # print(result)
 
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+diagonal = [matrix[i][i] for i in range(len(matrix))]
+
+print(diagonal)
+
 # ids = [1, 2, 3]
 # names = ["Anu", "Riya", "Binu"]
 # result = [{"id": i, "name": n} for i, n in zip(ids, names)]
@@ -60,6 +70,6 @@
 # print(result)
 
 
-numbers = [10, 20.5, 30, 40.5, 50]
-result = [str(x) for x in numbers if type(x) == int]
-print(result)
+# numbers = [10, 20.5, 30, 40.5, 50]
+# result = [str(x) for x in numbers if type(x) == int]
+# print(result)
