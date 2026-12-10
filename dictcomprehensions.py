@@ -67,6 +67,11 @@
 # result = {x: "Even" if x % 2 == 0 else "Odd" for x in range(1, 31)}
 # print(result)
 
+# keys = ["a", "b", "c"]
+# values = [10, 20, 30]
+# result = {k: v for k, v in zip(keys, values)} if len(keys) == len(values) else {}
+# print(result)
+
 # students = {
 #     "Anu": 85,
 #     "Riya": 35,
