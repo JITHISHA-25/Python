@@ -46,9 +46,10 @@
 # a={i: i**2  if i%2==0 else i**3 for i in n}
 # print(a)
 
-n={"a":1,"b":2,"c":3}
-a={k:v**2 if v%2==0 else v**3 for k,v in n.items()}
-print(a)
+# n={"a":1,"b":2,"c":3}
+# a={k:v**2 if v%2==0 else v**3 for k,v in n.items()}
+# print(a)
+
 
 
 
