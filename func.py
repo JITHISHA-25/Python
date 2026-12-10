@@ -30,9 +30,9 @@
 # output=list(map(lambda x:x**3,n))
 # print(output)
 
-n=[2,3,4,7,89,45]
-output=list(filter(lambda x:x>5,n))
-print(output)
+# n=[2,3,4,7,89,45]
+# output=list(filter(lambda x:x>5,n))
+# print(output)
  
 
 
