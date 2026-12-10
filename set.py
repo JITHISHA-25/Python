@@ -12,13 +12,18 @@
 # numbers.pop()
 # print(numbers)
 # print(len(numbers))
-s1={1, 2, 3, 4, 5}
-s2={4, 5, 6, 7, 8}
+# s1={1, 2, 3, 4, 5}
+# s2={4, 5, 6, 7, 8}
 
-print(s1.union(s2))
-print(s1 | s2)
-print( s1 & s2)
+# print(s1.union(s2))
+# print(s1 | s2)
+# print( s1 & s2)
 
-print( s1 - s2)
+# print( s1 - s2)
+
+n={1,4,5,7,8,8,9,4}
+s={x**2 for x in n}
+print(s)
+
 
 
