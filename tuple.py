@@ -15,10 +15,10 @@ numbers = (10, 20, 30, 40, 20)
 # result = tuple1 + tuple2
 # print(result)
 
-my_list = list(numbers)
-print("Converted list:", my_list)
+# my_list = list(numbers)
+# print("Converted list:", my_list)
 
-new_tuple = tuple(my_list)
-print("Converted tuple:", new_tuple)
-del new_tuple
-print("Tuple deleted")
+# new_tuple = tuple(my_list)
+# print("Converted tuple:", new_tuple)
+# del new_tuple
+# print("Tuple deleted")
